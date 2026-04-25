@@ -1,0 +1,62 @@
+{
+  "name": "Material",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Material name"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "wood",
+        "vinyl",
+        "chain_link",
+        "aluminum",
+        "ornamental_iron",
+        "composite",
+        "hardware",
+        "concrete",
+        "labor",
+        "other"
+      ],
+      "description": "Material category"
+    },
+    "unit": {
+      "type": "string",
+      "enum": [
+        "each",
+        "linear_ft",
+        "sq_ft",
+        "bag",
+        "box",
+        "roll",
+        "hour",
+        "day",
+        "panel",
+        "section"
+      ],
+      "description": "Unit of measurement"
+    },
+    "unit_cost": {
+      "type": "number",
+      "description": "Cost per unit in dollars"
+    },
+    "description": {
+      "type": "string",
+      "description": "Material description"
+    },
+    "sku": {
+      "type": "string",
+      "description": "SKU or part number"
+    },
+    "supplier": {
+      "type": "string",
+      "description": "Supplier name"
+    }
+  },
+  "required": [
+    "name",
+    "unit_cost"
+  ]
+}
